@@ -1,0 +1,65 @@
+<!DOCTYPE html>                <!-- HTML5 문서 선언 -->
+<html lang="ko">               <!-- 문서 언어: 한국어 -->
+<head>                         <!-- 문서 정보 영역 -->
+  <meta charset="UTF-8">       <!-- 한글 깨짐 방지 -->
+  <title>태그 실습</title>     <!-- 탭 제목 -->
+</head>                        <!-- 문서 정보 끝 -->
+<body>                         <!-- 여기 아래에 예제 추가 -->
+    <!-- block 요소의 경우 폭을 줄여도 한 줄 전체는 혼자 씀 -->
+    <div style="width: 100px; background: gold;">block</div>
+    <!-- inline 요소의 경우 width이 무시된다. -->
+    <span style="width: 250px; background: pink;">inline A</span>
+    <!-- 인라인 요소 A와 나란히 표시된다. -->
+    <span style="background: skyblue">inline B</span>
+    <!-- inline-block은 나란히 놓이지만(inline 처럼) width, height을 가진다(block 처럼)-->
+    <button style="width: 300px;">inline-block</button>
+
+    <!-- inline 안에는 블록을 넣지 않으며, block은 대체로 block, inline 둘 다 담을 수 있다. (중첩) -->
+    <div><p>가능: div 안의 p태그</p></div> <!-- 올바른 중첩 -->
+    <p><div>불가: p안의 div</div></p> <!-- 브라우저가 div 앞에서 p를 강제로 닫는다. -->
+    <!-- div : 영역을 묶는 block 컨테이너 -->
+    <div style="background: lightblue; padding: 10px;">
+        이것은 div 블록 요소입니다.
+    </div>
+    <!-- span : 텍스트 일부를 묶기 위한 inline 컨테이너 -->
+    <p>
+        이것은 <span style="color: red;">span 요소</span>다. <!-- 일부 글자만 색 변환 -->
+    </p>
+
+    <!-- 시맨틱 태그 : 태그 자체에 의미가 있어, 웹 페이지의 구조 및 목적을 전달하는 태그-->
+    <!-- header : 문서의 머리글 영역, 여러 번 사용 가능 -->
+    <header>
+        <h1>사이트 제목</h1>
+    </header>
+    <!-- nav : 네비게이션 영역, 주요한 이동 링크 묶음에 쓴다. ( 모든 링크를 감쌀 필요는 없음 ) -->
+    <nav>
+        <a href="#">홈</a>
+        <a href="#">소개</a>
+    </nav>
+    <!-- main : 주요 콘텐츠 영역, 문서에 하나만 둔다. -->
+    <main> <!-- 본문 시작을 알림 -->
+        <p>핵심 내용</p> <!-- 페이지의 주제-->
+    </main> <!-- 본문 끝을 알림 -->
+    <!-- artcile : 독립적인 컨텐츠 영역, 따로 떼어놔도 말이 되는 콘텐츠 ( 블로그 글, 뉴스 기사, 댓글 ) -->
+    <article> <!-- 글 하나 시작 -->
+        <h2>글 제목</h2> <!-- 제목 -->
+        <p>글 내용</p> <!-- 본문 -->
+    </article>
+    <!-- section : 주제별 콘텐츠 그룹, 같은 주제를 묶고 보통 제목을 함께 둔다. -->
+    <section>
+        <h2>최신 글</h2> <!-- 묶음 제목 -->
+        <p>글 목록</p> <!-- 같은 주제의 내용 -->
+    </section>
+    <!-- aside : 사이드 컨텐츠, 주 컨텐츠와 간접적으로 관련된 내용 (관련 링크, 카테고리, 광고 등...) -->
+    <aside> <!-- 사이드 시작 -->
+        <h3>카테고리</h3>
+        <ul>
+            <li>HTML</li>
+        </ul>
+    </aside>
+    <!-- 바닥글 영역, 페이지나 섹션의 바닥글 ( 저작권, 연락처 등... ) -->
+    <footer>
+        <p>&copy; 2025 내 웹사이트</p> <!-- &copy;는 © 기호 -->
+    </footer>
+</body>                        <!-- 화면 영역 끝 -->
+</html>                        <!-- 문서 끝 -->
